@@ -78,15 +78,15 @@ body{font-family:'Montserrat',sans-serif;background:#fff;padding:24px 16px 40px;
 
   <!-- PACK SELECTOR -->
   <div class="pack-row">
-    <div class="pack" id="p12" onclick="selPack(12)">
-      <div class="pack-img-wrap"><img src="https://placehold.co/100x70?text=12+Pack" alt="12 Shot Pack" style="width:100%;height:70px;object-fit:contain;border-radius:4px;"/></div>
-      <div class="pack-name">12 Shot Pack</div>
+    <div class="pack" id="p30" onclick="selPack(30)">
+      <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/Kaching-Bundles-d0c4887c-499f-4e90-97c7-a100da8ec5f2.png?v=1769723732" alt="30 Gummies" style="width:100%;height:70px;object-fit:contain;border-radius:4px;"/></div>
+      <div class="pack-name">30 Gummies</div>
       <div class="pack-srv">$3.02 per serving</div>
     </div>
-    <div class="pack sel" id="p24" onclick="selPack(24)">
+    <div class="pack sel" id="p60" onclick="selPack(60)">
       <div class="vbadge">Value Pack · Save 32%</div>
-      <div class="pack-img-wrap"><img src="https://placehold.co/100x70?text=24+Pack" alt="24 Shot Pack" style="width:100%;height:70px;object-fit:contain;border-radius:4px;"/></div>
-      <div class="pack-name">24 Shot Pack</div>
+      <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/RYZE_IMAGE_02.webp?v=1769720930" alt="60 Gummies" style="width:100%;height:70px;object-fit:contain;border-radius:4px;"/></div>
+      <div class="pack-name">60 Gummies</div>
       <div class="pack-srv">$2.88 per serving</div>
     </div>
   </div>
@@ -137,9 +137,9 @@ body{font-family:'Montserrat',sans-serif;background:#fff;padding:24px 16px 40px;
   </div>
 
   <!-- CTA -->
-  <button class="cta">
+  <a id="ctaBtn" class="cta" href="https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207183500%26items%255B0%255D%255Bselling_plan%255D%3D3276800140%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout" style="text-decoration:none;display:block;">
     ADD TO CART &nbsp;·&nbsp; <span class="c-was" id="ctaW">$100.00</span><span class="c-now" id="ctaP">$69.12</span>
-  </button>
+  </a>
 
   <!-- GUARANTEE -->
   <div class="guar">
@@ -155,14 +155,18 @@ body{font-family:'Montserrat',sans-serif;background:#fff;padding:24px 16px 40px;
 </div>
 <script>
 const PX={
-  12:{sub:36.24,otp:43.20,orig:50.00},
-  24:{sub:69.12,otp:86.40,orig:100.00}
+  30:{sub:36.24,otp:43.20,orig:50.00,
+    subLink:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207150732%26items%255B0%255D%255Bselling_plan%255D%3D3276767372%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',
+    otpLink:'https://mynuora.com/products/9049996165260/variants/46781207150732'},
+  60:{sub:69.12,otp:86.40,orig:100.00,
+    subLink:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207183500%26items%255B0%255D%255Bselling_plan%255D%3D3276800140%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',
+    otpLink:'https://mynuora.com/products/9049996165260/variants/46781207183500'}
 };
-let pack=24,mode='sub';
+let pack=60,mode='sub';
 function selPack(n){
   pack=n;
-  document.getElementById('p12').classList.toggle('sel',n===12);
-  document.getElementById('p24').classList.toggle('sel',n===24);
+  document.getElementById('p30').classList.toggle('sel',n===30);
+  document.getElementById('p60').classList.toggle('sel',n===60);
   render();
 }
 
@@ -191,6 +195,7 @@ function render(){
   const live=mode==='sub'?p.sub:p.otp;
   document.getElementById('ctaP').textContent=fmt(live);
   document.getElementById('ctaW').textContent=fmt(p.orig);
+  document.getElementById('ctaBtn').href=mode==='sub'?p.subLink:p.otpLink;
 }
 
 render();
