@@ -2,14 +2,14 @@
   @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
   *{box-sizing:border-box;margin:0;padding:0;}
   .v1-w{font-family:'Montserrat',sans-serif;background:#fff;padding:24px 0 10px;width:100%;}
-  .v1-w .pack-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;}
-  .v1-w .pack{border:1.5px solid #E0E0E0;border-radius:10px;padding:12px 8px 11px;text-align:center;cursor:pointer;position:relative;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .v1-w .pack-row{display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;gap:8px;margin-bottom:20px;width:100%;}
+  .v1-w .pack{border:1.5px solid #E0E0E0;border-radius:10px;padding:28px 6px 11px;text-align:center;cursor:pointer;position:relative;background:#fff;display:flex !important;flex-direction:column !important;align-items:center !important;justify-content:flex-start;flex:1 1 0 !important;min-width:0 !important;width:0 !important;}
   .v1-w .pack.sel{border:2px solid #F5C842;}
-  .v1-w .pack-img-wrap{width:100%;margin-bottom:8px;display:flex;align-items:center;justify-content:center;min-height:70px;}
-  .v1-w .pack-name{font-size:12.5px;font-weight:700;color:#1A1A1A;margin-bottom:3px;}
-  .v1-w .pack-srv{font-size:11.5px;color:#777;font-weight:500;}
-  .v1-w .vbadge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#F5C842;color:#1A1A1A;font-size:10.5px;font-weight:700;padding:3px 11px;border-radius:20px;white-space:nowrap;}
-  .v1-w .tagline{font-size:15px;font-weight:700;color:#1A1A1A;text-align:left;margin-bottom:14px;line-height:1.4;}
+  .v1-w .pack-img-wrap{width:100%;height:80px;margin-bottom:8px;display:flex;align-items:flex-end;justify-content:center;}
+  .v1-w .pack-name{font-size:11px;font-weight:700;color:#1A1A1A;margin-bottom:2px;white-space:normal;word-break:break-word;text-align:center;}
+  .v1-w .pack-cadence{font-size:9px;font-weight:600;color:#888;white-space:normal;word-break:break-word;text-align:center;line-height:1.3;}
+  .v1-w .vbadge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#F5C842;color:#1A1A1A;font-size:8px;font-weight:700;padding:3px 7px;border-radius:20px;white-space:nowrap;width:max-content;max-width:150%;}
+  .v1-w .tagline{font-size:14px;font-weight:700;color:#1A1A1A;text-align:left;margin-bottom:14px;line-height:1.4;}
   .v1-w .sub-card{border:2px solid #F5C842;border-radius:12px;padding:15px 15px 14px;margin-bottom:10px;cursor:pointer;background:#fff;}
   .v1-w .sub-card.off{border:1.5px solid #E0E0E0;}
   .v1-w .row-top{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;}
@@ -19,18 +19,17 @@
   .v1-w .radio.off{border-color:#BDBDBD !important;}
   .v1-w .rdot{width:9px !important;height:9px !important;border-radius:50% !important;background:#F5C842 !important;display:block !important;}
   .v1-w .rdot.hide{display:none !important;}
-  .v1-w .card-title{font-size:13.5px;font-weight:700;color:#1A1A1A;line-height:1.3;}
+  .v1-w .card-title{font-size:13px;font-weight:700;color:#1A1A1A;line-height:1.3;}
   .v1-w .prices{text-align:right;flex-shrink:0;}
-  .v1-w .p-now{display:block;font-size:15px;font-weight:800;color:#CC2222;line-height:1.2;}
-  .v1-w .p-was{display:block;font-size:12px;font-weight:500;color:#ABABAB;text-decoration:line-through;margin-top:2px;}
+  .v1-w .p-now{display:block !important;font-size:15px;font-weight:800;color:#CC2222;line-height:1.2;}
+  .v1-w .p-was{display:block !important;font-size:12px;font-weight:500;color:#ABABAB;text-decoration:line-through;margin-top:2px;}
   .v1-w .ship-pill{display:inline-block;background:#F5C842;color:#1A1A1A;font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:20px;letter-spacing:.1px;white-space:nowrap;width:fit-content;}
   .v1-w .perks{display:flex;flex-direction:column;gap:6px;margin-top:20px;}
   .v1-w .perk{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#2D2D2D;font-weight:600;}
   .v1-w .otp-card{border:1.5px solid #E0E0E0;border-radius:12px;padding:15px;margin-bottom:12px;cursor:pointer;background:#fff;}
   .v1-w .otp-card.sel{border:2px solid #F5C842;}
-  .v1-w .otp-radio.on{border-color:#F5C842 !important;}
-  .v1-w .otp-rdot{display:none !important;}
-  .v1-w .otp-rdot.show{display:block !important;}
+  .v1-w .otp-prices{display:none !important;}
+  .v1-w .otp-card.sel .otp-prices{display:block !important;}
   .v1-w .stock{display:flex;align-items:center;justify-content:center;gap:7px;font-size:12px;color:#444;font-weight:500;margin-bottom:14px;}
   .v1-w .sin{color:#2D7A2D;font-weight:700;}
   .v1-w .cta{display:block;width:100%;background:#1A1A1A;color:#fff;border:none;border-radius:50px;padding:17px 20px;font-family:'Montserrat',sans-serif;font-size:14px;font-weight:800;text-align:center;cursor:pointer;letter-spacing:.4px;margin-bottom:14px;text-decoration:none;}
@@ -43,92 +42,67 @@
   .v1-w .g-text{font-size:11.5px;color:#777;line-height:1.5;font-weight:500;}
   </style>
   
-  <div class="v1-w" id="v1root" data-pack="60" data-mode="sub"
-    onclick="
-      if(!window.V1PX){
-        window.V1PX={
-          30:{sub:36.24,otp:43.20,orig:50.00,subDiscount:'27%',subSrv:1.21,otpSrv:1.44,
-            subLink:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207150732%26items%255B0%255D%255Bselling_plan%255D%3D3276767372%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',
-            otpLink:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207150732%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout'},
-          60:{sub:69.12,otp:86.40,orig:100.00,subDiscount:'31%',subSrv:1.15,otpSrv:1.44,
-            subLink:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207183500%26items%255B0%255D%255Bselling_plan%255D%3D3276800140%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',
-            otpLink:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207183500%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout'}
-        };
-        window.v1Init=function(pack,mode){
-          var root=document.getElementById('v1root');
-          root.dataset.pack=pack;root.dataset.mode=mode;
-          var p=V1PX[pack];var isSub=mode==='sub';
-          document.getElementById('v1p30').className=pack===30?'pack sel':'pack';
-          document.getElementById('v1p60').className=pack===60?'pack sel':'pack';
-          document.getElementById('v1SubCard').className=isSub?'sub-card':'sub-card off';
-          document.getElementById('v1OtpCard').className=isSub?'otp-card':'otp-card sel';
-          document.getElementById('v1rSub').className=isSub?'radio':'radio off';
-          document.getElementById('v1rdSub').className=isSub?'rdot':'rdot hide';
-          document.getElementById('v1rOtp').className=isSub?'radio off otp-radio':'radio off otp-radio on';
-          document.getElementById('v1rdOtp').className=isSub?'rdot otp-rdot':'rdot otp-rdot show';
-          document.getElementById('v1subDiscount').textContent='Subscribe & Save '+p.subDiscount;
-          document.getElementById('v1perkDiscount').textContent='Save '+p.subDiscount+' on every order';
-          document.getElementById('v1shipPill').style.display=pack===60?'inline-block':'none';
-          document.getElementById('v1subP').textContent='$'+p.sub.toFixed(2);
-          document.getElementById('v1subW').textContent='$'+p.orig.toFixed(2);
-          document.getElementById('v1otpP').textContent='$'+p.otp.toFixed(2);
-          document.getElementById('v1otpW').textContent='$'+p.orig.toFixed(2);
-          var live=isSub?p.sub:p.otp;
-          document.getElementById('v1ctaP').textContent='$'+live.toFixed(2);
-          document.getElementById('v1ctaW').textContent='$'+p.orig.toFixed(2);
-          document.getElementById('v1CtaBtn').href=isSub?p.subLink:p.otpLink;
-          document.getElementById('v1p30srv').textContent='$'+(isSub?V1PX[30].subSrv:V1PX[30].otpSrv).toFixed(2)+' per serving';
-          document.getElementById('v1p60srv').textContent='$'+(isSub?V1PX[60].subSrv:V1PX[60].otpSrv).toFixed(2)+' per serving';
-        };
-      }
-    ">
+  <div class="v1-w" id="v1root" data-pack="90" data-mode="sub">
   
     <div class="pack-row">
-      <div class="pack" id="v1p30" onclick="v1Init(30,document.getElementById('v1root').dataset.mode||'sub')">
-        <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/Kaching-Bundles-d0c4887c-499f-4e90-97c7-a100da8ec5f2.png?v=1769723732" alt="30 Gummies" style="width:100%;height:70px;object-fit:contain;border-radius:4px;"/></div>
+      <div class="pack" id="v1p30" onclick="v1Go(30,document.getElementById('v1root').dataset.mode)">
+        <div style="height:13px;"></div>
+        <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/Kaching-Bundles-d0c4887c-499f-4e90-97c7-a100da8ec5f2.png?v=1769723732" alt="30 Gummies" style="max-width:100%;max-height:80px;object-fit:contain;"/></div>
         <div class="pack-name">30 Gummies</div>
-        <div class="pack-srv" id="v1p30srv">$1.44 per serving</div>
+        <div class="pack-cadence">1 pack · monthly</div>
       </div>
-      <div class="pack sel" id="v1p60" onclick="v1Init(60,document.getElementById('v1root').dataset.mode||'sub')">
-        <div class="vbadge" id="v1vbadge">Value Pack · Save 31%</div>
-        <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/RYZE_IMAGE_02.webp?v=1769720930" alt="60 Gummies" style="width:100%;height:120px;object-fit:contain;border-radius:4px;"/></div>
+      <div class="pack" id="v1p60" onclick="v1Go(60,document.getElementById('v1root').dataset.mode)">
+        <div class="vbadge">Value Pack</div>
+        <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/RYZE_IMAGE_02.webp?v=1769720930" alt="60 Gummies" style="max-width:120%;max-height:120px;object-fit:contain;"/></div>
         <div class="pack-name">60 Gummies</div>
-        <div class="pack-srv" id="v1p60srv">$1.15 per serving</div>
+        <div class="pack-cadence">2 packs · every 2 months</div>
+      </div>
+      <div class="pack sel" id="v1p90" onclick="v1Go(90,document.getElementById('v1root').dataset.mode)">
+        <div class="vbadge" style="background:#1A1A1A;color:#F5C842;">Best Value</div>
+        <div class="pack-img-wrap"><img src="https://cdn.shopify.com/s/files/1/0671/0345/7420/files/Kaching-Bundles-8f3583a4-df0e-4a38-be5a-6022efe20e66.png?v=1769723759" alt="90 Gummies" style="max-width:100%;max-height:80px;object-fit:contain;"/></div>
+        <div class="pack-name">90 Gummies</div>
+        <div class="pack-cadence">3 packs · every 3 months</div>
       </div>
     </div>
   
-    <div class="tagline">Built to be a ritual — not a one-time thing</div>
+    <div class="tagline">Your daily vaginal health routine</div>
   
-    <div class="sub-card" id="v1SubCard" onclick="v1Init(parseInt(document.getElementById('v1root').dataset.pack)||60,'sub')">
+    <div class="sub-card" id="v1SubCard" onclick="v1Go(parseInt(document.getElementById('v1root').dataset.pack),'sub')">
       <div class="row-top">
         <div class="left-col">
           <div class="radio" id="v1rSub"><div class="rdot" id="v1rdSub"></div></div>
           <div class="title-pill-col">
-            <div class="card-title" id="v1subDiscount">Subscribe &amp; Save 31%</div>
+            <div class="card-title" id="v1subDiscount">Subscribe &amp; Save 60%</div>
             <span class="ship-pill" id="v1shipPill">+ Free Shipping</span>
           </div>
         </div>
         <div class="prices">
-          <span class="p-now" id="v1subP">$69.12</span>
-          <span class="p-was" id="v1subW">$100.00</span>
+          <span class="p-now" id="v1subP">$69.01</span>
+          <span class="p-was" id="v1subW">$173.97</span>
         </div>
       </div>
       <div class="perks">
         <div class="perk"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f5c842" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"></path></svg>No commitment, cancel anytime</div>
-        <div class="perk"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f5c842" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"></path></svg><span id="v1perkDiscount">Save 31% on every order</span></div>
-        <div class="perk"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f5c842" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"></path></svg>Fresh monthly deliveries</div>
+        <div class="perk"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f5c842" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"></path></svg>      <span id="v1perkDiscount">Save 60% on every order</span></div>
+        <div class="perk" id="v1cadencePerk"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f5c842" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"></path></svg>
+          <span id="v1cadence30" style="display:none;">Fresh monthly deliveries</span>
+          <span id="v1cadence60" style="display:none;">Fresh delivery every 2 months</span>
+          <span id="v1cadence90">Fresh delivery every 3 months</span>
+        </div>
       </div>
     </div>
   
-    <div class="otp-card" id="v1OtpCard" onclick="v1Init(parseInt(document.getElementById('v1root').dataset.pack)||60,'otp')">
+    <div class="otp-card" id="v1OtpCard" onclick="v1Go(parseInt(document.getElementById('v1root').dataset.pack),'otp')">
       <div class="row-top" style="align-items:center;">
         <div class="left-col" style="align-items:center;">
-          <div class="radio off otp-radio" id="v1rOtp"><div class="rdot otp-rdot" id="v1rdOtp"></div></div>
+          <div id="v1rOtp" style="width:18px;height:18px;border-radius:50%;border:2px solid #BDBDBD;flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+            <svg id="v1rdOtp" width="9" height="9" viewBox="0 0 9 9"><circle cx="4.5" cy="4.5" r="4.5" fill="transparent"/></svg>
+          </div>
           <div class="card-title">One time purchase</div>
         </div>
-        <div class="prices">
-          <span class="p-now" id="v1otpP">$86.40</span>
-          <span class="p-was" id="v1otpW">$100.00</span>
+        <div class="prices otp-prices">
+          <span class="p-now" id="v1otpP">$107.99</span>
+          <span class="p-was" id="v1otpW">$173.97</span>
         </div>
       </div>
     </div>
@@ -139,8 +113,8 @@
       <span><span class="sin">In stock</span>, ready to ship in our next shipment</span>
     </div>
   
-    <a class="cta" id="v1CtaBtn" href="https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46781207183500%26items%255B0%255D%255Bselling_plan%255D%3D3276800140%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout">
-      ADD TO CART &nbsp;·&nbsp; <span class="c-was" id="v1ctaW">$100.00</span><span class="c-now" id="v1ctaP">$69.12</span>
+    <a class="cta" id="v1CtaBtn" href="https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230238860%26items%255B0%255D%255Bselling_plan%255D%3D3278143628%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout">
+      ADD TO CART &nbsp;·&nbsp; <span class="c-was" id="v1ctaW">$173.97</span><span class="c-now" id="v1ctaP">$69.01</span>
     </a>
   
     <div class="guar">
@@ -154,3 +128,42 @@
     </div>
   
   </div>
+  
+  <style>#v1root{display:block;}</style>
+  <script>
+  window.V1D={
+    30:{sub:36.24,otp:43.20,orig:57.99,disc:'37%',cadence:'Fresh monthly deliveries',sl:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230173324%26items%255B0%255D%255Bselling_plan%255D%3D3276767372%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',ol:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230173324%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout'},
+    60:{sub:59.12,otp:86.40,orig:115.98,disc:'49%',cadence:'Fresh delivery every 2 months',sl:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230206092%26items%255B0%255D%255Bselling_plan%255D%3D3276800140%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',ol:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230206092%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout'},
+    90:{sub:69.01,otp:107.99,orig:173.97,disc:'60%',sl:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230238860%26items%255B0%255D%255Bselling_plan%255D%3D3278143628%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout',ol:'https://mynuora.com/cart/clear?return_to=%2Fcart%2Fadd%3Fitems%255B0%255D%255Bid%255D%3D46799230238860%26items%255B0%255D%255Bquantity%255D%3D1%26return_to%3D%252Fcheckout'}
+  };
+  window.v1Go=function(pack,mode){
+    var root=document.getElementById('v1root');
+    root.dataset.pack=pack;
+    root.dataset.mode=mode;
+    var p=window.V1D[pack];
+    var s=mode==='sub';
+    document.getElementById('v1p30').className=pack===30?'pack sel':'pack';
+    document.getElementById('v1p60').className=pack===60?'pack sel':'pack';
+    document.getElementById('v1p90').className=pack===90?'pack sel':'pack';
+    document.getElementById('v1SubCard').className=s?'sub-card':'sub-card off';
+    document.getElementById('v1rSub').className=s?'radio':'radio off';
+    document.getElementById('v1rdSub').className=s?'rdot':'rdot hide';
+    document.getElementById('v1OtpCard').className=s?'otp-card':'otp-card sel';
+    document.getElementById('v1rOtp').style.borderColor=s?'#BDBDBD':'#F5C842';
+    document.getElementById('v1rdOtp').querySelector('circle').setAttribute('fill',s?'transparent':'#F5C842');
+    document.getElementById('v1subDiscount').textContent='Subscribe & Save '+p.disc;
+    document.getElementById('v1perkDiscount').textContent='Save '+p.disc+' on every order';
+    document.getElementById('v1cadence30').style.display=pack===30?'inline':'none';
+    document.getElementById('v1cadence60').style.display=pack===60?'inline':'none';
+    document.getElementById('v1cadence90').style.display=pack===90?'inline':'none';
+    document.getElementById('v1shipPill').style.display=pack===60||pack===90?'inline-block':'none';
+    document.getElementById('v1subP').textContent='$'+p.sub.toFixed(2);
+    document.getElementById('v1subW').textContent='$'+p.orig.toFixed(2);
+    document.getElementById('v1otpP').textContent='$'+p.otp.toFixed(2);
+    document.getElementById('v1otpW').textContent='$'+p.orig.toFixed(2);
+    var live=s?p.sub:p.otp;
+    document.getElementById('v1ctaP').textContent='$'+live.toFixed(2);
+    document.getElementById('v1ctaW').textContent='$'+p.orig.toFixed(2);
+    document.getElementById('v1CtaBtn').href=s?p.sl:p.ol;
+  };
+  </script>
